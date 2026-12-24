@@ -2,9 +2,9 @@
 
 Preparing a GHZ state requires a coherent choice between all zeros and all ones. A single laser-excited control can influence many targets at once. How much total time must the atoms spend in short-lived Rydberg levels?
 
-**The gain from more neighbors depends on the interaction strength.** With a fixed ratio of pair strength to drive, increasing the degree cap eightfold cuts the optimal exposure scale in half. With perfect blockade, a fourfold increase suffices.
+**The gain from more neighbors depends on the interaction strength.** In the cube-root regime, increasing the degree cap eightfold halves the exposure scale. With perfect blockade, a fourfold increase suffices.
 
-Let $`n`$ count atoms, $`D`$ bound the number of neighbors per atom, $`\Omega`$ bound each local Rabi frequency and $`B\ge\Omega`$ bound the angular frequency of each pair interaction. Optimize over fixed graphs and coherent controls. The minimum integrated mean number of excited atoms for exact preparation satisfies
+Let $`n`$ count atoms, $`D`$ bound the number of neighbors per atom, $`\Omega`$ bound each local Rabi frequency and $`B\ge\Omega`$ bound the angular frequency of each pair interaction. For three or more atoms and a degree cap from two through the atom count minus one, optimize over fixed graphs and coherent controls. The infimum of the integrated mean excitation count for exact preparation satisfies
 
 ```math
 \Lambda_*=\Theta(n/R),\qquad
@@ -29,7 +29,7 @@ For hard blockade set $`R=\Omega\sqrt D`$. As the scaled loss grows without boun
 
 - **Lower bound.** A two-copy swap measures how strongly one atom is entangled with the rest. Weighting that swap by the number of excited neighbors controls how fast all sites can gain entanglement per unit exposure. The [proof](science/witness.md) allows arbitrary pulse duration.
 - **Preparation.** First grow a small GHZ state along a path. Promote separated controls together on one branch. Their shifts add, so a single [detuned pulse](science/construction.md) can give every target the right conditional sign while keeping its excitation small. The cost includes creating and holding the controls.
-- **Loss.** The [surviving state](science/loss.md) retains its probability weight throughout the proof. Success includes every trial, even when decay changes the state of the surviving atoms.
+- **Loss.** The [surviving state](science/loss.md) retains its probability weight throughout the proof. Fidelity counts every trial. Any loss contributes zero.
 
 The lower bounds hold for every allowed graph. The construction chooses the edges, with one identical static shift on every edge. A dense graph drawn on paper need not describe an array. In a [plane with fixed minimum spacing](science/geometry.md) and inverse-sixth-power interactions of fixed strength, even the weak distant pairs together cannot give sublinear exposure.
 

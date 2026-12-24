@@ -4,7 +4,7 @@ A single excited atom can change the evolution of several neighbors. Multiplying
 
 ## System and allowed controls
 
-There are $`n\ge 3`$ sites on a fixed simple graph of maximum degree at most $`D`$, with $`2\le D\le n-1`$. Site $`i`$ has a finite stable space containing orthogonal logical states $`|0\rangle,|1\rangle`$ and a finite excited space with projector $`R_i`$. All levels belong to one of these two spaces. Write
+There are $`n\ge 3`$ sites on a fixed simple graph of maximum degree at most $`D`$, with $`2\le D\le n-1`$. Site $`i`$ has a finite stable space containing orthogonal logical states $`|0\rangle,|1\rangle`$ and a finite nonzero excited space with projector $`R_i`$. All levels belong to one of these two spaces. Write
 
 ```math
 N=\sum_i R_i,\qquad
@@ -18,7 +18,7 @@ W_{ij}=R_iR_j W_{ij}R_iR_j,\qquad
 \lVert W_{ij}\rVert\le B,\qquad B\ge\Omega\gt0.
 ```
 
-Take Hermitian, piecewise continuous controls, with arbitrary finite duration and no bandwidth or total laser power constraint. Ideal instantaneous local stable rotations may equivalently be implemented over finite intervals when the ideal trajectory is stable. No pre-existing entanglement, measurement, replenishment or conditioning on success is supplied.
+Take Hermitian, piecewise continuous controls, with arbitrary finite duration and no bandwidth or total laser power constraint. For a path that is stable during local basis changes, finite-duration stable rotations add no ideal exposure. The loss comparison applies to these rotations too, although the actual fidelity may depend on their duration. No pre-existing entanglement, measurement, replenishment or conditioning on success is supplied.
 
 In the separate **hard blockade** model, project the sum of local terms onto the space with no adjacent pair excited. This projection changes the permitted dynamics. No limit in pulse duration or interchange of limits is needed.
 
