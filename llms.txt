@@ -1,0 +1,20 @@
+# Rydberg GHZ loss limit
+
+> How much time must atoms spend in short-lived excited levels to prepare a stable GHZ state? Distinguish the fixed interaction graph from the degree-constrained optimum.
+
+## Reading routes
+
+- [Overview](README.md) gives the crossover and its physical interpretation.
+- [Scientific guide](science/README.md) compares bounded degree, dense designed graphs and planar arrays.
+- [Model](science/model.md) defines the site-local drive bound, pair support, hard projection, graph choice, duration and irreversible loss. Quote these assumptions with the theorem.
+- [Converse](science/witness.md) proves the two-copy rate inequality. Only the cutoff-one mask justifies compression in the hard model.
+- [Loss](science/loss.md) includes failed trials and bounds the large-loss fidelity. Survival and conditional fidelity differ from the reported objective.
+- [Construction](science/construction.md) allocates controls, path separators and targets. Winding counts work on the correlated branches. Arbitrary control strings are outside this guarantee.
+- [Geometry](science/geometry.md) separates the converse with weak tails from stability of an individual pulse. The fifth-root dependence on the interaction ratio is a one-sided estimate.
+- [Precedents](references/RELATED_WORK.md) and [bibliography](references/references.bib) identify the earlier protocols and their objectives.
+
+## Study and reproduction
+
+- [Milestones](learning/MILESTONES.md) connect background ideas to the proof and construction.
+- [Study bridge](learning/BRIDGE.md) translates the Rydberg review's gate and ensemble discussion into this model.
+- [Checks](verification/README.md) explain how to run [the simulation](verification/verify.py) and interpret its output. Finite cases test closure and normalization. The proof supplies the uniform orders.
